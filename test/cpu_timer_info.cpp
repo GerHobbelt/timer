@@ -19,7 +19,7 @@ using boost::timer::cpu_timer;
 using boost::timer::auto_cpu_timer;
 using std::cout; using std::endl;
 
-int cpp_main( int argc, char * argv[] )
+int cpp_main(int argc, const char** argv)
 {
   cpu_times start_time;
   start_time.clear();
