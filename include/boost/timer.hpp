@@ -18,7 +18,7 @@
 #define BOOST_TIMER_HPP
 
 #if !defined(BOOST_TIMER_ENABLE_DEPRECATED)
-# error This header is deprecated and will be removed. (You can define BOOST_TIMER_ENABLE_DEPRECATED to suppress this error.)
+# error This header is deprecated and will be removed. (You can define BOOST_TIMER_ENABLE_DEPRECATED to suppress this error.)  Use the facilities in <boost/timer/timer.hpp> instead.
 #endif
 
 #include <boost/config/header_deprecated.hpp>
