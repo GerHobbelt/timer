@@ -69,6 +69,12 @@ namespace timer
     void          start() BOOST_NOEXCEPT;
     void          stop() BOOST_NOEXCEPT;
     void          resume() BOOST_NOEXCEPT; 
+	void          restart() BOOST_NOEXCEPT {
+		if (!is_stopped()) {
+			stop();
+		}
+		start();
+	}
 
   private:
     cpu_times     m_times;
